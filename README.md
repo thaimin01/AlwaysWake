@@ -1,5 +1,5 @@
 # AlwaysWake
-An alarm clock that comes with 4 mechanical switches, a 2.25 inch TFT screen, and runs on rp2040
+An alarm clock that comes with 4 mechanical switches, a 2.25 inch TFT screen, and runs on the XIAO-ESP32-C3    
 
 Features:
 
@@ -18,13 +18,16 @@ And pomodoro, Countdown for your everyday uses
 
 Schematic
 
-<img width="1186" height="640" alt="schematic" src="https://github.com/user-attachments/assets/7fa9847c-068f-4abb-a2d4-687e3d8e3a2a" />
+<img width="1159" height="568" alt="image" src="https://github.com/user-attachments/assets/6bb93bb7-c469-438e-b3bf-c28130d44d7e" />
+
 
 PCB
 
-<img width="921" height="556" alt="PCB" src="https://github.com/user-attachments/assets/6cde22c8-88b6-4de1-bb89-bf2a05059fc9" />
+<img width="864" height="594" alt="image" src="https://github.com/user-attachments/assets/722f360d-5046-4694-bb3c-d0c29c12f185" />
 
-<img width="1166" height="723" alt="fin" src="https://github.com/user-attachments/assets/06cd58a8-02d5-4e56-8483-7659bc400eb5" />
+
+<img width="923" height="773" alt="image" src="https://github.com/user-attachments/assets/e8612bc4-fa1a-49be-bbc5-6ab6be365210" />
+
 
 Case
 
